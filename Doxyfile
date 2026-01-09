@@ -1,0 +1,54 @@
+# --- Projet ---
+PROJECT_NAME           = "Projet_IA_Mixte"
+
+# --- Entrées ---
+INPUT                  = ..
+OUTPUT_DIRECTORY       = ../docs
+RECURSIVE              = YES
+# Uniquement ces extensions
+FILE_PATTERNS          = *.py *.cpp *.hpp *.c *.h *.md *.css *.jar
+
+# --- Configuration pour C++/C/Python ---
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+OPTIMIZE_OUTPUT_JAVA   = YES
+SOURCE_BROWSER         = YES
+
+# --- Graphiques ---
+HAVE_DOT               = YES
+uml_LOOK               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+
+# --- Sortie ---
+GENERATE_HTML          = YES
+GENERATE_TREEVIEW      = YES
+
+# --- Readme ---
+USE_MDFILE_AS_MAINPAGE = README.md
+
+# --- Todolist ---
+GENERATE_TODOLIST      = YES
+
+# --- Tex ---
+USE_MATHJAX            = YES
+MATHJAX_FORMAT         = HTML-CSS
+MATHJAX_RELPATH        = https://cdn.jsdelivr.net/npm/mathjax@2
+MATHJAX_EXTENSIONS     = TeX/AMSmaths TeX/AMSsymbols
+GENERATE_LATEX         = NO
+
+# --- PLANTUML ---
+# Demande d'avoir Java
+# Télécharger plantuml.jar
+# Le placer à cote du Doxyfile
+PLANTUML_JAR_PATH      = plantuml.jar
+# PLANTUML_JAVA_PATH   = "C:\Program Files\Common Files\Oracle\Java\javapath\java.exe"
+
+
+# --- STYLE ---
+GENERATE_TREEVIEW      = YES
+HTML_EXTRA_STYLESHEET  = doxygen-awesome.css
+HTML_COLORSTYLE        = LIGHT
+
+# --- Sortie ---
+GENERATE_HTML          = YES
